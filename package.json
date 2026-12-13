@@ -1,0 +1,21 @@
+{
+  "name": "scopesync",
+  "version": "1.0.0",
+  "description": "ScopeSync - Client Proposal, Milestone Sign-Off & Onboarding Portal powered by Claude via MCP (zero AI inside).",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Velaga Ram Praveen Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "zod": "^4.3.6"
+  }
+}
